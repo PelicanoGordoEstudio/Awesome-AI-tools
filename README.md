@@ -28,6 +28,7 @@ Colección curada de recursos y proyectos de **Inteligencia Artificial**: modelo
 - [AutoGPT](https://github.com/Torantulino/Auto-GPT) → Agente autónomo para tareas complejas.
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) → Ejemplo de agente IA minimalista.
 - [OpenAI Whisper](https://github.com/openai/whisper) → Reconocimiento de voz con IA.
+- [LobbyClip](https://www.lobbyclip.com/) → Convierte dos fotos en vídeos cortos de dúos en un vestíbulo de hotel; generación de pago con créditos, servicio propietario.
 
 ---
 
